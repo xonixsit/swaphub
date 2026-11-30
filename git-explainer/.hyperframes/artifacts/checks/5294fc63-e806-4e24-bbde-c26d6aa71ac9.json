@@ -1,0 +1,424 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 2,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-explainer\\compositions\\add.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "gsap_css_transform_conflict",
+        "severity": "error",
+        "message": "\"#commit-history .line\" has CSS `transform: scaleX(0)` and a GSAP tween animates scaleX. GSAP will overwrite the full CSS transform, discarding any translateX(-50%) centering or CSS scale value.",
+        "selector": "#commit-history .line",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-explainer\\compositions\\commit.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Remove the transform from CSS and use tl.fromTo('#commit-history .line', { xPercent: -50, x: -1000 }, { xPercent: -50, x: 0 }) so GSAP owns the full transform state. tl.fromTo is exempt from this rule."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-explainer\\compositions\\commit.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-explainer\\compositions\\hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "gsap_css_transform_conflict",
+        "severity": "error",
+        "message": "\"#outro-history .line\" has CSS `transform: scaleX(0)` and a GSAP tween animates scaleX. GSAP will overwrite the full CSS transform, discarding any translateX(-50%) centering or CSS scale value.",
+        "selector": "#outro-history .line",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-explainer\\compositions\\outro.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Remove the transform from CSS and use tl.fromTo('#outro-history .line', { xPercent: -50, x: -1000 }, { xPercent: -50, x: 0 }) so GSAP owns the full transform state. tl.fromTo is exempt from this rule."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-explainer\\compositions\\outro.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-explainer\\compositions\\working.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 3,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.333,
+        "selector": "#hook-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1248,
+          "top": 349.34,
+          "right": 1633.24,
+          "bottom": 929.35,
+          "width": 385.24,
+          "height": 580.01
+        },
+        "containerSelector": "#hook-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1230,
+          "top": 360,
+          "right": 1530,
+          "bottom": 720,
+          "width": 300,
+          "height": 360
+        },
+        "overflow": {
+          "right": 103.24,
+          "top": 10.66,
+          "bottom": 209.35
+        },
+        "dataAttributes": {
+          "data-svg-origin": "18 -2"
+        },
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 1248,
+          "y": 349.34,
+          "width": 385.24,
+          "height": 580.01
+        },
+        "firstSeen": 2.333,
+        "lastSeen": 2.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.333
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 7,
+        "selector": "#working-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1298,
+          "top": 355.75,
+          "right": 1562,
+          "bottom": 651.75,
+          "width": 264,
+          "height": 296
+        },
+        "containerSelector": "#working-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1280,
+          "top": 360,
+          "right": 1580,
+          "bottom": 720,
+          "width": 300,
+          "height": 360
+        },
+        "overflow": {
+          "top": 4.25
+        },
+        "dataAttributes": {
+          "data-svg-origin": "18 -2"
+        },
+        "sourceFile": "compositions/working.html",
+        "bbox": {
+          "x": 1298,
+          "y": 355.75,
+          "width": 264,
+          "height": 296
+        },
+        "firstSeen": 7,
+        "lastSeen": 7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 35,
+        "selector": "#outro-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 268,
+          "top": 375.24,
+          "right": 900.44,
+          "bottom": 936.14,
+          "width": 632.44,
+          "height": 560.9
+        },
+        "containerSelector": "#outro-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 250,
+          "top": 380,
+          "right": 550,
+          "bottom": 740,
+          "width": 300,
+          "height": 360
+        },
+        "overflow": {
+          "right": 350.44,
+          "top": 4.76,
+          "bottom": 196.14
+        },
+        "dataAttributes": {
+          "data-svg-origin": "18 -2"
+        },
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 268,
+          "y": 375.24,
+          "width": 632.44,
+          "height": 560.9
+        },
+        "firstSeen": 35,
+        "lastSeen": 39.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          35,
+          39.667
+        ]
+      }
+    ],
+    "duration": 42,
+    "samples": [
+      2.333,
+      7,
+      11.667,
+      16.333,
+      21,
+      25.667,
+      30.333,
+      35,
+      39.667
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.333,
+      11.667,
+      21,
+      30.333,
+      39.667
+    ],
+    "checked": 33,
+    "passed": 33
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 42 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.50 s (16.50–21.00 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 16.5,
+        "seconds": 4.5,
+        "floorSeconds": 3,
+        "until": 21
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.63 s (27.63–33.25 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 27.625,
+        "seconds": 5.625,
+        "floorSeconds": 3,
+        "until": 33.25
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 336
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

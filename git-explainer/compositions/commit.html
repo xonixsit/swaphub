@@ -1,0 +1,132 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #commit-title {
+      position: absolute; left: 140px; top: 120px; width: 1300px;
+      font-family: var(--font-display); font-weight: 800; font-size: 92px;
+      letter-spacing: -0.02em; color: var(--ink);
+    }
+    #commit-title .word { display: inline-block; }
+    #commit-title .accent { color: var(--accent); }
+    #commit-term {
+      left: 120px; top: 500px; width: 1120px; height: 360px;
+      background: var(--panel); border: 6px solid #0f1620; border-radius: 18px;
+      box-shadow: 0 22px 0 rgba(22,35,58,0.12); overflow: hidden;
+    }
+    #commit-term .bar { height: 56px; background: #0f1620; display: flex; align-items: center; gap: 12px; padding: 0 22px; }
+    #commit-term .bar i { width: 18px; height: 18px; border-radius: 50%; display: inline-block; }
+    #commit-term .bar .r { background: #ff5f56; } #commit-term .bar .y { background: #febc2e; } #commit-term .bar .g { background: #28c840; }
+    #commit-term .body { padding: 30px 34px; font-family: var(--font-mono); font-size: 36px; }
+    #commit-term .ps1 { color: var(--term-green); font-weight: 700; }
+    #commit-cmd { color: var(--panel-ink); display: inline-block; white-space: nowrap; clip-path: inset(0 100% 0 0); }
+    #commit-caret { display: inline-block; width: 20px; height: 38px; background: var(--term-green); vertical-align: -6px; margin-left: 4px; }
+
+    #commit-box {
+      left: 1320px; top: 300px; width: 470px; height: 300px;
+      border: 6px solid #9fb2c8; border-radius: 20px; background: #ffffff;
+    }
+    #commit-box .box-label {
+      position: absolute; left: 24px; top: -20px;
+      font-family: var(--font-mono); font-size: 28px; font-weight: 700;
+      color: #5b6b7d; background: var(--ground); padding: 2px 14px;
+    }
+    #commit-file { left: 1430px; top: 350px; width: 150px; height: 191px; }
+    #commit-stamp {
+      position: absolute; left: 1360px; top: 470px;
+      font-family: var(--font-mono); font-size: 30px; font-weight: 700;
+      color: #ffffff; background: var(--accent); border: 4px solid #b83518;
+      border-radius: 10px; padding: 6px 18px; transform: rotate(-6deg);
+    }
+
+    #commit-history { left: 200px; top: 940px; width: 1520px; height: 8px; }
+    #commit-history .line {
+      position: absolute; inset: 0; background: var(--ink); border-radius: 4px;
+      transform-origin: left center;
+    }
+    #commit-node {
+      position: absolute; left: 900px; top: 906px; width: 76px; height: 76px;
+    }
+  </style>
+  <div id="root" data-composition-id="commit" data-width="1920" data-height="1080">
+    <h1 id="commit-title" class="clip" data-start="5.2" data-duration="6.8" data-track-index="2">
+      <span class="word">git</span> <span class="word">commit</span> <span class="word">=</span> <span class="word accent">snapshot</span>
+    </h1>
+
+    <div id="commit-box" class="clip" data-start="0.1" data-duration="11.9" data-track-index="1">
+      <span class="box-label">snapshot</span>
+    </div>
+    <div id="commit-file" class="clip" data-start="0.2" data-duration="11.8" data-track-index="3">
+      <svg width="150" height="191" viewBox="0 0 150 191">
+        <rect x="6" y="6" width="138" height="179" rx="11" fill="#FFFFFF" stroke="#16233A" stroke-width="7"/>
+        <path d="M102 6 L144 48 L102 48 Z" fill="#E9EFF6" stroke="#16233A" stroke-width="7" stroke-linejoin="round"/>
+        <rect x="26" y="72" width="82" height="11" rx="5" fill="#CBD8E6"/>
+        <rect x="26" y="99" width="62" height="11" rx="5" fill="#CBD8E6"/>
+        <rect x="26" y="126" width="96" height="13" rx="6" fill="#17A398"/>
+      </svg>
+    </div>
+    <div id="commit-stamp" class="clip" data-start="3.7" data-duration="8.3" data-track-index="4">committed</div>
+
+    <div id="commit-history" class="clip" data-start="4.2" data-duration="7.8" data-track-index="1">
+      <div class="line"></div>
+    </div>
+    <div id="commit-node" class="clip" data-start="4.6" data-duration="7.4" data-track-index="4">
+      <svg width="76" height="76" viewBox="0 0 76 76">
+        <circle cx="38" cy="38" r="34" fill="#F05033" stroke="#16233A" stroke-width="7"/>
+        <circle cx="38" cy="38" r="12" fill="#FFFFFF"/>
+      </svg>
+    </div>
+
+    <div id="commit-term" class="clip" data-start="0.2" data-duration="11.8" data-track-index="4">
+      <div class="bar"><i class="r"></i><i class="y"></i><i class="g"></i></div>
+      <div class="body"><span class="ps1">$</span> <span id="commit-cmd">git commit -m "fix: header"</span><span id="commit-caret"></span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#commit-term",
+      { opacity: 0, y: 50 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0.2);
+
+    tl.fromTo("#commit-cmd",
+      { clipPath: "inset(0 100% 0 0)" },
+      { clipPath: "inset(0 0% 0 0)", duration: 2.16, ease: "none" },
+      0.8);
+    tl.to("#commit-caret", { opacity: 0.15, duration: 0.18, yoyo: true, repeat: 11, ease: "none" }, 0.8);
+
+    // file flies into the snapshot box
+    tl.to("#commit-file",
+      { x: 60, y: 40, scale: 0.9, duration: 0.6, ease: "power3.inOut" },
+      3.0);
+
+    // stamp
+    tl.fromTo("#commit-box",
+      { scale: 1.12 },
+      { scale: 1, duration: 0.3, ease: "back.out(1.6)" },
+      3.6);
+    tl.to("#commit-box", { borderColor: "#F05033", duration: 0.25, ease: "power2.out" }, 3.6);
+    tl.fromTo("#commit-stamp",
+      { opacity: 0, scale: 1.6 },
+      { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.7)" },
+      3.7);
+
+    // history line draws
+    tl.fromTo("#commit-history .line", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, 4.2);
+    // commit node pops
+    tl.fromTo("#commit-node",
+      { opacity: 0, scale: 0.4 },
+      { opacity: 1, scale: 1, duration: 0.36, ease: "back.out(1.7)" },
+      4.6);
+
+    tl.fromTo("#commit-title .word",
+      { opacity: 0, filter: "blur(6px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power2.out", stagger: 0.07 },
+      5.2);
+
+    // handoff: push toward history
+    tl.to("#commit-history", { scale: 1.04, duration: 0.6, ease: "power2.inOut" }, 11.2);
+
+    window.__timelines["commit"] = tl;
+  </script>
+</template>

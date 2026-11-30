@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "historyId": "8006b725-d9be-491d-b6e6-d737d27298e6",
+  "currentRevision": "3ec25b12-4fb9-4aaf-a85d-ad18ec7360b7",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "check.err": {
+      "hash": "eb5e099398b9bb5ead499311655ea1feaff8e6c567fac872e24adf9a5259c8e1",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\eb\\eb5e099398b9bb5ead499311655ea1feaff8e6c567fac872e24adf9a5259c8e1"
+    },
+    "check.json": {
+      "hash": "f637eb602b77541bb5fef4c6b0cead4a1f2474411083082445f85ff0b7ba07de",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\f6\\f637eb602b77541bb5fef4c6b0cead4a1f2474411083082445f85ff0b7ba07de"
+    },
+    "compositions/commit.html": {
+      "hash": "18fdfebcd5ba9b6c1e3feedc8e6ae4747a2747b32e1a0c5ec44fbc6389e3e6ce",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\18\\18fdfebcd5ba9b6c1e3feedc8e6ae4747a2747b32e1a0c5ec44fbc6389e3e6ce"
+    },
+    "compositions/disk.html": {
+      "hash": "9c00b03355fc191f4ca4cf2b26601d2d00b33cba4203a7d967b0c1edeeaca1e3",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\9c\\9c00b03355fc191f4ca4cf2b26601d2d00b33cba4203a7d967b0c1edeeaca1e3"
+    },
+    "compositions/hook.html": {
+      "hash": "bcb8d25335dfc01985e5d3a017cc25269afa6de8d764bd05fe70d433ded73e82",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\bc\\bcb8d25335dfc01985e5d3a017cc25269afa6de8d764bd05fe70d433ded73e82"
+    },
+    "compositions/payoff.html": {
+      "hash": "b0fa45fe67a5da8304fdf0ecd7b9b6b1c0848dde13c326e6c1bffff64f188d3d",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\b0\\b0fa45fe67a5da8304fdf0ecd7b9b6b1c0848dde13c326e6c1bffff64f188d3d"
+    },
+    "compositions/split.html": {
+      "hash": "5001951b3656fc610ace5a47059ebf90ee9080fb990213f803a90b46512f93e5",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\50\\5001951b3656fc610ace5a47059ebf90ee9080fb990213f803a90b46512f93e5"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "93bf78bd1146c303630ae3b6ea2fa5cc32adebd68546f335acd3d18078b0c11a",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\93\\93bf78bd1146c303630ae3b6ea2fa5cc32adebd68546f335acd3d18078b0c11a"
+    },
+    "lint.err": {
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lint.json": {
+      "hash": "fd5a4d005392e7058ebd65f4827591b70d84cf7388a42cae8f17a4e176588931",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\fd\\fd5a4d005392e7058ebd65f4827591b70d84cf7388a42cae8f17a4e176588931"
+    },
+    "meta.json": {
+      "hash": "28e9cec2aa530eb56e4a55556e2159bb8e68ba69f6195b55e35d193ea20e00dd",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\28\\28e9cec2aa530eb56e4a55556e2159bb8e68ba69f6195b55e35d193ea20e00dd"
+    },
+    "package.json": {
+      "hash": "45ef8253e030d4e55043d98f96fc7a8866a7a2fb50f5bc041a458d5e8db296f4",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\45\\45ef8253e030d4e55043d98f96fc7a8866a7a2fb50f5bc041a458d5e8db296f4"
+    },
+    "render.out": {
+      "hash": "91051bbcddf1bd304b31fbc57486a36269ad1d5eaafc4441ca9af0856c80f9da",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\91\\91051bbcddf1bd304b31fbc57486a36269ad1d5eaafc4441ca9af0856c80f9da"
+    },
+    "render.err": {
+      "hash": "ed75583174883d5090a7433282dc79af6d3b2e984805c914ee342e4cd6aa9dba",
+      "content": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\ed\\ed75583174883d5090a7433282dc79af6d3b2e984805c914ee342e4cd6aa9dba"
+    }
+  },
+  "revisions": {
+    "3ec25b12-4fb9-4aaf-a85d-ad18ec7360b7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795709640935,
+      "endedAt": 1795709641031,
+      "files": {
+        "check.err": {
+          "before": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\30\\303f1d5ea35ccd3c0c3ce555d3f885ac7c50091c55da0f84aa5dc07414f581dd",
+          "after": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\eb\\eb5e099398b9bb5ead499311655ea1feaff8e6c567fac872e24adf9a5259c8e1"
+        },
+        "check.json": {
+          "before": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\f6\\f637eb602b77541bb5fef4c6b0cead4a1f2474411083082445f85ff0b7ba07de"
+        },
+        "render.err": {
+          "before": null,
+          "after": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\ed\\ed75583174883d5090a7433282dc79af6d3b2e984805c914ee342e4cd6aa9dba"
+        },
+        "render.out": {
+          "before": null,
+          "after": "C:\\Users\\Hp\\.cache\\hyperframes\\history\\8006b725-d9be-491d-b6e6-d737d27298e6\\blobs\\91\\91051bbcddf1bd304b31fbc57486a36269ad1d5eaafc4441ca9af0856c80f9da"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "c4db857e-ad7c-4dc3-bd8a-2804121c92af"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "c4db857e-ad7c-4dc3-bd8a-2804121c92af",
+        "scope": "project",
+        "report": "C:\\xonixs_kilo\\git-two-doors\\.hyperframes\\artifacts\\checks\\c4db857e-ad7c-4dc3-bd8a-2804121c92af.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795709309487,
+        "contentHash": "b6ebc257cd6a80ebda4ca91682d707439c3747cb3d67d086c952104364aaf19e",
+        "revision": null,
+        "inputFingerprint": "285818d8efd98d7941cc4297b8bb5c57f97d14c7273d28aa5cdda8fb1a8f8928",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "9c63ef68-e473-45d2-80fd-782641d7182a",
+      "completedAt": 1795709780653,
+      "output": "C:\\xonixs_kilo\\git-two-doors\\out-draft.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

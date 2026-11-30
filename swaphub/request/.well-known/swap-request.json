@@ -1,0 +1,18 @@
+{
+  "protocol": "swap-request-link/v1",
+  "exports": [
+    {
+      "network": "swap_request",
+      "front_man": "requester_agent",
+      "aliases": [
+        "swap_request",
+        "requester_agent"
+      ],
+      "url": "swap_request"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

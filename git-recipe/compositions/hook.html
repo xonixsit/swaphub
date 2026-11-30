@@ -1,0 +1,65 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #c-hook-card {
+      left: 560px; top: 210px; width: 800px; height: 650px;
+      background: var(--card); border: 8px solid var(--ink); border-radius: 18px;
+      box-shadow: 14px 14px 0 rgba(26,20,16,0.25);
+    }
+    #c-hook-card .ctitle {
+      position: absolute; left: 44px; top: 34px;
+      font-family: var(--font-display); font-size: 64px; letter-spacing: 0.02em; color: var(--ink);
+    }
+    #c-hook-card .cline { position: absolute; left: 44px; height: 14px; border-radius: 7px; background: #e4dcc6; }
+    #c-hook-card .c1 { top: 150px; width: 560px; }
+    #c-hook-card .c2 { top: 210px; width: 460px; }
+    #c-hook-card .c3 { top: 300px; width: 520px; }
+    #c-hook-card .c4 { top: 360px; width: 380px; }
+
+    .bigword {
+      position: absolute; font-family: var(--font-display); font-size: 210px;
+      line-height: 0.9; letter-spacing: -0.03em; color: var(--ink);
+      text-shadow: 8px 8px 0 rgba(251,246,233,0.9);
+    }
+    #c-hook-add { left: 150px; top: 640px; }
+    #c-hook-commit { left: 980px; top: 250px; color: var(--accent-text); }
+    #c-hook-host { left: 1230px; top: 690px; width: 240px; height: 288px; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div id="c-hook-card" class="clip" data-start="0.1" data-duration="7.9" data-track-index="1">
+      <span class="ctitle">RECIPE</span>
+      <div class="cline c1"></div><div class="cline c2"></div>
+      <div class="cline c3"></div><div class="cline c4"></div>
+    </div>
+
+    <div id="c-hook-add" class="bigword clip" data-start="0.6" data-duration="7.4" data-track-index="2">git add</div>
+    <div id="c-hook-commit" class="bigword clip" data-start="1.6" data-duration="6.4" data-track-index="2">git commit</div>
+
+    <div id="c-hook-host" class="clip" data-start="0" data-duration="8" data-track-index="4">
+      <svg width="240" height="288" viewBox="0 0 300 360">
+        <ellipse cx="150" cy="346" rx="96" ry="17" fill="#1A1410" opacity="0.22"/>
+        <g id="c-hook-bot">
+          <line x1="150" y1="42" x2="150" y2="14" stroke="#1A1410" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="150" cy="10" r="12" fill="#F05033" stroke="#1A1410" stroke-width="8"/>
+          <rect x="55" y="46" width="190" height="228" rx="48" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/>
+          <rect x="85" y="82" width="130" height="108" rx="28" fill="#1A1410"/>
+          <g id="c-hook-eyes"><circle cx="121" cy="128" r="14" fill="#7EE787"/><circle cx="179" cy="128" r="14" fill="#7EE787"/></g>
+          <path d="M120 158 Q150 182 180 158" stroke="#7EE787" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <g style="transform-box: fill-box; transform-origin: 50% 0%;"><rect x="18" y="150" width="48" height="20" rx="10" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/></g>
+          <g style="transform-box: fill-box; transform-origin: 50% 0%;"><rect x="234" y="150" width="48" height="20" rx="10" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/></g>
+          <rect x="96" y="268" width="40" height="26" rx="12" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/>
+          <rect x="164" y="268" width="40" height="26" rx="12" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-hook-card", { opacity: 0, scale: 0.82, rotation: -8 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.5, ease: "back.out(1.4)" }, 0.1);
+    tl.fromTo("#c-hook-add", { opacity: 0, scale: 1.7, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.6)" }, 0.6);
+    tl.fromTo("#c-hook-commit", { opacity: 0, scale: 1.7, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.6)" }, 1.6);
+    tl.fromTo("#c-hook-host", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.4)" }, 2.4);
+    tl.to("#c-hook-card", { rotation: -1, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 1 }, 7.0);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

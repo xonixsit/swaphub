@@ -1,0 +1,727 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-two-doors\\compositions\\commit.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#b-disk-icon\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#b-disk-icon",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-two-doors\\compositions\\disk.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.1s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-two-doors\\compositions\\disk.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-two-doors\\compositions\\hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-two-doors\\compositions\\payoff.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-two-doors\\compositions\\split.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 6,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 1.889,
+        "selector": "#b-hook-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1258,
+          "top": 350.92,
+          "right": 1522,
+          "bottom": 646.92,
+          "width": 264,
+          "height": 296
+        },
+        "containerSelector": "#b-hook-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1240,
+          "top": 360,
+          "right": 1540,
+          "bottom": 720,
+          "width": 300,
+          "height": 360
+        },
+        "overflow": {
+          "top": 9.08
+        },
+        "dataAttributes": {
+          "data-svg-origin": "18 -2"
+        },
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 1258,
+          "y": 350.92,
+          "width": 264,
+          "height": 296
+        },
+        "firstSeen": 1.889,
+        "lastSeen": 1.889,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.889
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 9.444,
+        "selector": "#b-door-disk > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 523,
+          "top": 186,
+          "right": 667,
+          "bottom": 239,
+          "width": 144,
+          "height": 53
+        },
+        "containerSelector": "#b-door-disk",
+        "text": "Ctrl+S",
+        "fixHint": "Text is 144px x 53px inside 470px x 640px and overflows by up to 64px; increase the container height to at least ~704px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 360,
+          "top": 250,
+          "right": 830,
+          "bottom": 890,
+          "width": 470,
+          "height": 640
+        },
+        "overflow": {
+          "top": 64
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/split.html",
+        "bbox": {
+          "x": 523,
+          "y": 186,
+          "width": 144,
+          "height": 53
+        },
+        "firstSeen": 9.444,
+        "lastSeen": 9.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.444
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 9.444,
+        "selector": "#b-door-commit > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 1205,
+          "top": 186,
+          "right": 1445,
+          "bottom": 239,
+          "width": 240,
+          "height": 53
+        },
+        "containerSelector": "#b-door-commit",
+        "text": "git commit",
+        "fixHint": "Text is 240px x 53px inside 470px x 640px and overflows by up to 64px; increase the container height to at least ~704px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 1090,
+          "top": 250,
+          "right": 1560,
+          "bottom": 890,
+          "width": 470,
+          "height": 640
+        },
+        "overflow": {
+          "top": 64
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/split.html",
+        "bbox": {
+          "x": 1205,
+          "y": 186,
+          "width": 240,
+          "height": 53
+        },
+        "firstSeen": 9.444,
+        "lastSeen": 9.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.444
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 9.444,
+        "selector": "#b-split-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 854.4,
+          "top": 713.72,
+          "right": 1065.6,
+          "bottom": 950.52,
+          "width": 211.2,
+          "height": 236.8
+        },
+        "containerSelector": "#b-split-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 840,
+          "top": 720,
+          "right": 1080,
+          "bottom": 1008,
+          "width": 240,
+          "height": 288
+        },
+        "overflow": {
+          "top": 6.28
+        },
+        "dataAttributes": {
+          "data-svg-origin": "18 -2"
+        },
+        "sourceFile": "compositions/split.html",
+        "bbox": {
+          "x": 854.4,
+          "y": 713.72,
+          "width": 211.2,
+          "height": 236.8
+        },
+        "firstSeen": 9.444,
+        "lastSeen": 9.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.444
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 13.222,
+        "selector": "#b-disk-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1298,
+          "top": 375.04,
+          "right": 1562,
+          "bottom": 671.04,
+          "width": 264,
+          "height": 296
+        },
+        "containerSelector": "#b-disk-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1280,
+          "top": 380,
+          "right": 1580,
+          "bottom": 740,
+          "width": 300,
+          "height": 360
+        },
+        "overflow": {
+          "top": 4.96
+        },
+        "dataAttributes": {
+          "data-svg-origin": "18 -2"
+        },
+        "sourceFile": "compositions/disk.html",
+        "bbox": {
+          "x": 1298,
+          "y": 375.04,
+          "width": 264,
+          "height": 296
+        },
+        "firstSeen": 13.222,
+        "lastSeen": 13.222,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.222
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 20.778,
+        "selector": "#b-commit-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1534.4,
+          "top": 357.56,
+          "right": 1745.6,
+          "bottom": 594.36,
+          "width": 211.2,
+          "height": 236.8
+        },
+        "containerSelector": "#b-commit-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1520,
+          "top": 360,
+          "right": 1760,
+          "bottom": 648,
+          "width": 240,
+          "height": 288
+        },
+        "overflow": {
+          "top": 2.44
+        },
+        "dataAttributes": {
+          "data-svg-origin": "18 -2"
+        },
+        "sourceFile": "compositions/commit.html",
+        "bbox": {
+          "x": 1534.4,
+          "y": 357.56,
+          "width": 211.2,
+          "height": 236.8
+        },
+        "firstSeen": 20.778,
+        "lastSeen": 24.556,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20.778,
+          24.556
+        ]
+      }
+    ],
+    "duration": 34,
+    "samples": [
+      1.889,
+      5.667,
+      9.444,
+      13.222,
+      17,
+      20.778,
+      24.556,
+      28.333,
+      32.111
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 6,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.95:1; WCAG AA requires 3:1.",
+        "text": "git",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(239,233,223)",
+        "ratio": 2.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,79,50)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > h1 > span:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 794.3125,
+          "y": 150,
+          "width": 121.3125,
+          "height": 102
+        },
+        "time": 1.889,
+        "times": [
+          1.889
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.95:1; WCAG AA requires 3:1.",
+        "text": "save",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(239,233,223)",
+        "ratio": 2.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,79,50)",
+        "large": true,
+        "selector": "div > div:nth-of-type(3) > div > h1 > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/split.html",
+        "bbox": {
+          "x": 1115.46875,
+          "y": 90,
+          "width": 183.625,
+          "height": 111
+        },
+        "time": 9.444,
+        "times": [
+          9.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.95:1; WCAG AA requires 3:1.",
+        "text": "git commit",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(239,233,223)",
+        "ratio": 2.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,79,50)",
+        "large": true,
+        "selector": "div > div:nth-of-type(3) > div > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/split.html",
+        "bbox": {
+          "x": 1096,
+          "y": 186,
+          "width": 458,
+          "height": 53
+        },
+        "time": 9.444,
+        "times": [
+          9.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.95:1; WCAG AA requires 3:1.",
+        "text": "unchanged.",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(239,233,223)",
+        "ratio": 2.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,79,50)",
+        "large": true,
+        "selector": "div > div:nth-of-type(4) > div > h1 > span > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/disk.html",
+        "bbox": {
+          "x": 459.125,
+          "y": 120,
+          "width": 483.1875,
+          "height": 94.75
+        },
+        "time": 17,
+        "times": [
+          17
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.95:1; WCAG AA requires 3:1.",
+        "text": "updated.",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(239,233,223)",
+        "ratio": 2.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,79,50)",
+        "large": true,
+        "selector": "div > div:nth-of-type(5) > div > h1 > span > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/commit.html",
+        "bbox": {
+          "x": 459.125,
+          "y": 120,
+          "width": 373.71875,
+          "height": 94.75
+        },
+        "time": 24.556,
+        "times": [
+          24.556
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.95:1; WCAG AA requires 3:1.",
+        "text": "git commit",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(239,233,223)",
+        "ratio": 2.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,79,50)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/payoff.html",
+        "bbox": {
+          "x": 200,
+          "y": 426,
+          "width": 220,
+          "height": 45
+        },
+        "time": 32.111,
+        "times": [
+          32.111
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.95:1; WCAG AA requires 3:1.",
+        "text": "committed",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(239,233,223)",
+        "ratio": 2.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,79,50)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/payoff.html",
+        "bbox": {
+          "x": 1000,
+          "y": 430,
+          "width": 162,
+          "height": 40
+        },
+        "time": 32.111,
+        "times": [
+          32.111
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.95:1; WCAG AA requires 3:1.",
+        "text": "commit.",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(239,233,223)",
+        "ratio": 2.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,79,50)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > h1 > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/payoff.html",
+        "bbox": {
+          "x": 929.453125,
+          "y": 613,
+          "width": 480.890625,
+          "height": 166
+        },
+        "time": 32.111,
+        "times": [
+          32.111
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.95:1; WCAG AA requires 3:1.",
+        "text": "·",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(239,233,223)",
+        "ratio": 2.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(237,79,50)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(3) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/payoff.html",
+        "bbox": {
+          "x": 868.203125,
+          "y": 980,
+          "width": 20.40625,
+          "height": 45
+        },
+        "time": 32.111,
+        "times": [
+          32.111
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.889,
+      9.444,
+      17,
+      24.556,
+      32.111
+    ],
+    "checked": 26,
+    "passed": 17
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 34 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 272
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

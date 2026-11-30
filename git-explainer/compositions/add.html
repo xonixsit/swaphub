@@ -1,0 +1,113 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #add-title {
+      position: absolute; left: 140px; top: 120px; width: 1200px;
+      font-family: var(--font-display); font-weight: 800; font-size: 96px;
+      letter-spacing: -0.02em; color: var(--ink);
+    }
+    #add-title .word { display: inline-block; }
+    #add-title .accent { color: var(--accent); }
+    #add-term {
+      left: 120px; top: 520px; width: 1040px; height: 400px;
+      background: var(--panel); border: 6px solid #0f1620; border-radius: 18px;
+      box-shadow: 0 22px 0 rgba(22,35,58,0.12);
+      overflow: hidden;
+    }
+    #add-term .bar {
+      height: 58px; background: #0f1620; display: flex; align-items: center; gap: 12px; padding: 0 22px;
+    }
+    #add-term .bar i { width: 18px; height: 18px; border-radius: 50%; display: inline-block; }
+    #add-term .bar .r { background: #ff5f56; } #add-term .bar .y { background: #febc2e; } #add-term .bar .g { background: #28c840; }
+    #add-term .body { padding: 34px 34px; font-family: var(--font-mono); font-size: 38px; }
+    #add-term .ps1 { color: var(--term-green); font-weight: 700; }
+    #add-cmd {
+      color: var(--panel-ink); display: inline-block; white-space: nowrap;
+      clip-path: inset(0 100% 0 0);
+    }
+    #add-caret { display: inline-block; width: 20px; height: 40px; background: var(--term-green); vertical-align: -6px; margin-left: 4px; }
+    #add-tray {
+      left: 1250px; top: 300px; width: 540px; height: 380px;
+      border: 6px dashed #9fb2c8; border-radius: 22px;
+    }
+    #add-tray .tray-label {
+      position: absolute; left: 26px; top: -20px;
+      font-family: var(--font-mono); font-size: 30px; font-weight: 700;
+      color: #5b6b7d; background: var(--ground); padding: 2px 14px;
+    }
+    #add-file { left: 250px; top: 330px; width: 200px; height: 255px; }
+    #add-chip {
+      position: absolute; left: 1330px; top: 560px;
+      font-family: var(--font-mono); font-size: 30px; font-weight: 700;
+      color: #ffffff; background: var(--teal); border: 4px solid #0f7d74;
+      border-radius: 999px; padding: 8px 22px;
+    }
+  </style>
+  <div id="root" data-composition-id="add" data-width="1920" data-height="1080">
+    <h1 id="add-title" class="clip" data-start="4.1" data-duration="5.9" data-track-index="2">
+      <span class="word">git</span> <span class="word">add</span> <span class="word">=</span> <span class="word accent">stage</span>
+    </h1>
+
+    <div id="add-tray" class="clip" data-start="0.1" data-duration="9.9" data-track-index="1">
+      <span class="tray-label">staging</span>
+    </div>
+
+    <div id="add-file" class="clip" data-start="0.2" data-duration="9.8" data-track-index="3">
+      <svg width="200" height="255" viewBox="0 0 200 255">
+        <rect x="8" y="8" width="184" height="239" rx="15" fill="#FFFFFF" stroke="#16233A" stroke-width="8"/>
+        <path d="M136 8 L192 64 L136 64 Z" fill="#E9EFF6" stroke="#16233A" stroke-width="8" stroke-linejoin="round"/>
+        <rect x="34" y="96" width="110" height="15" rx="7" fill="#CBD8E6"/>
+        <rect x="34" y="132" width="84" height="15" rx="7" fill="#CBD8E6"/>
+        <rect x="34" y="168" width="128" height="17" rx="8" fill="#17A398"/>
+      </svg>
+    </div>
+
+    <div id="add-chip" class="clip" data-start="3.2" data-duration="6.8" data-track-index="4">staged</div>
+
+    <div id="add-term" class="clip" data-start="0.2" data-duration="9.8" data-track-index="4">
+      <div class="bar"><i class="r"></i><i class="y"></i><i class="g"></i></div>
+      <div class="body"><span class="ps1">$</span> <span id="add-cmd">git add index.html</span><span id="add-caret"></span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#add-term",
+      { opacity: 0, y: 50 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0.2);
+
+    // typing: clip-path reveal, ~0.08s per char
+    tl.fromTo("#add-cmd",
+      { clipPath: "inset(0 100% 0 0)" },
+      { clipPath: "inset(0 0% 0 0)", duration: 1.44, ease: "none" },
+      0.8);
+
+    // caret blink while typing then settle
+    tl.to("#add-caret", { opacity: 0.15, duration: 0.18, yoyo: true, repeat: 7, ease: "none" }, 0.8);
+
+    // file flies to the staging tray
+    tl.to("#add-file",
+      { x: 1180, y: 150, scale: 0.86, duration: 0.6, ease: "power3.inOut" },
+      2.4);
+
+    // tray turns teal (staged)
+    tl.to("#add-tray", { borderColor: "#17a398", duration: 0.3, ease: "power2.out" }, 3.0);
+    tl.to("#add-tray .tray-label", { color: "#0f7d74", duration: 0.3 }, 3.0);
+
+    tl.fromTo("#add-chip",
+      { opacity: 0, scale: 0.7 },
+      { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.7)" },
+      3.2);
+
+    tl.fromTo("#add-title .word",
+      { opacity: 0, filter: "blur(6px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power2.out", stagger: 0.07 },
+      4.1);
+
+    // handoff: tray pulses
+    tl.to("#add-tray", { scale: 1.03, duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, 9.0);
+
+    window.__timelines["add"] = tl;
+  </script>
+</template>

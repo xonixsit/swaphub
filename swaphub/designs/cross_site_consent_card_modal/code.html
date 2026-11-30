@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-container":"#a44100","on-tertiary":"#ffffff","tertiary-fixed":"#ffdbcc","on-tertiary-fixed":"#351000","surface-container-highest":"#e0e3e5","outline-variant":"#c7c4d8","error-container":"#ffdad6","inverse-primary":"#c3c0ff","background":"#f7f9fb","inverse-surface":"#2d3133","inverse-on-surface":"#eff1f3","on-primary-container":"#dad7ff","surface":"#f7f9fb","outline":"#777587","surface-variant":"#e0e3e5","on-secondary-fixed-variant":"#005137","surface-container-lowest":"#ffffff","on-tertiary-fixed-variant":"#7b2f00","on-secondary-fixed":"#002114","on-primary":"#ffffff","on-secondary":"#ffffff","tertiary":"#7e3000","on-tertiary-container":"#ffd2be","surface-container-low":"#f2f4f6","on-secondary-container":"#00714e","on-background":"#191c1e","secondary":"#006c4a","primary":"#3525cd","surface-container-high":"#e6e8ea","on-surface-variant":"#464555","on-error":"#ffffff","secondary-fixed-dim":"#68dba9","tertiary-fixed-dim":"#ffb695","surface-tint":"#4d44e3","surface-container":"#eceef0","on-surface":"#191c1e","secondary-container":"#82f5c1","primary-fixed-dim":"#c3c0ff","error":"#ba1a1a","secondary-fixed":"#85f8c4","primary-fixed":"#e2dfff","on-primary-fixed-variant":"#3323cc","primary-container":"#4f46e5","on-primary-fixed":"#0f0069","surface-dim":"#d8dadc","surface-bright":"#f7f9fb","on-error-container":"#93000a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","space-lg":"1.5rem","margin":"1.5rem","space-sm":"0.5rem","space-xl":"2rem","gutter":"1rem","space-md":"1rem"},"fontFamily":{"body-sm":["Inter"],"title-md":["Inter"],"label-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"title-lg":["Inter"],"body-md":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"],"headline-lg-mobile":["Inter"],"label-lg":["Inter"],"label-sm":["Inter"]},"fontSize":{"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"title-lg":["18px",{"lineHeight":"26px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest border-b border-outline-variant"><div class="h-16 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm text-on-surface" href="#"><span class="material-symbols-outlined text-primary text-[24px]">swap_horiz</span><span class="font-title-md text-title-md tracking-tight">SwapHub</span></a><nav class="hidden md:flex items-center gap-space-sm" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg"><a aria-current="page" class="px-space-md py-space-sm transition-colors bg-primary-container text-on-primary-container font-bold rounded-lg" data-path="swaphub-request" href="#">SwapHub Request</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="swaphub-offer" href="#">SwapHub Offer</a></nav></div><div class="flex items-center gap-space-md"><div class="hidden lg:flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant"><span class="material-symbols-outlined text-secondary text-[16px]">verified_user</span><span class="font-label-sm text-label-sm">Your key — LLM calls use your provider and key, never the site's</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="max-w-7xl mx-auto px-margin py-space-xl"><div class="flex flex-col w-full">
+<!-- Underlying SwapHub Request Workspace (Dimmed beneath modal, interactive when dismissed) -->
+<div class="flex flex-col gap-space-lg">
+<!-- Context Bar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[22px]">hub</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase text-primary">Request Node</span>
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Online</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface truncate">request.swaphub.network · Agentic Liquidity Coordinator</p>
+</div>
+</div>
+<div class="flex items-center gap-space-md shrink-0">
+<div class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Relay Latency</span>
+<span class="font-title-md text-title-md text-secondary">18ms</span>
+<svg aria-hidden="true" class="w-16 h-5 text-secondary" fill="none" viewbox="0 0 64 20">
+<path d="M2 15 L12 12 L22 14 L32 7 L42 10 L52 4 L62 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<button class="px-space-md py-space-sm rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors flex items-center gap-space-xs shadow-sm" id="reopen-consent-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">shield_lock</span>
+<span>Review Consent</span>
+</button>
+</div>
+</div>
+<!-- Status Banner (updates after Allow / Decline) -->
+<div class="hidden items-center justify-between gap-space-md rounded-xl p-space-md bg-surface-container-lowest shadow-sm" id="workspace-status-banner">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px]" id="workspace-status-icon">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface" id="workspace-status-text"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Session ID: req_94a2_881f</span>
+</div>
+<!-- 12-Column Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left 7 Columns: Outbound Request Composer -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">01 / Outbound Intent</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Active Swap Request</h2>
+</div>
+<span class="px-space-md py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">Awaiting Consent</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="p-space-md rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Offering Asset</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">12.50 ETH-L2</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Escrow Vault #09</span>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Requested Asset</span>
+<span class="font-headline-sm text-headline-sm text-secondary">41,250 USDC</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Max Slippage 0.15%</span>
+</div>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Serialized Agent Payload</span>
+<span class="font-label-sm text-label-sm text-primary font-mono">140 / 140 chars</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-mono">Swap 12.50 ETH-L2 liquidity for 41,250 USDC on Offer-Node-04; max slippage 0.15%, settlement window 180s, atomic escrow hash 0x8f4a..c91e.</p>
+</div>
+</div>
+<!-- Visual Network Topology Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col sm:flex-row items-center gap-space-lg">
+<img class="w-full sm:w-44 h-32 rounded-lg object-cover shrink-0" data-alt="Minimalist architectural data visualization of an enterprise peer-to-peer liquidity network on a clean light slate background, crisp indigo and emerald geometric nodes connected by fine hairline vectors, soft studio lighting, modern corporate aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc2paKMMXEV4SeGD6RGazICctpEDOQ5lgf41MUOysv2vDa9U7M--EeBVp8UjXQDz61X2FlogVYjrsgfxn5gQNRYq0oz6ugBZcQq1eqy_uI3Ca94IJCFG0hAmmJRDdV5f0oQu129JX0c6n4sCwfVbX9n3qHh_wGfbuSI-mHOFd5FmmLwYQdqdVcSC0-lwxF3W2LhlZT1UXO9dqX-IbKw_IDHw_KCEl7SdL27sNEpxrW"/>
+<div class="flex flex-col gap-space-xs min-w-0">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">02 / Deterministic Routing</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Zero-Custody Cross-Site Handshake</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your local agent signs the intent with your provider key before dispatching to <span class="font-mono text-on-surface">offer.swaphub.network</span>.</p>
+</div>
+</div>
+</div>
+<!-- Right 5 Columns: Peer Attestation & Metrics -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">03 / Partner Verification</span>
+<div class="flex items-center justify-between gap-space-md">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Offer-Node-04</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">99.98% Settlement Uptime</p>
+</div>
+<svg aria-hidden="true" class="w-16 h-16 text-secondary shrink-0" viewbox="0 0 64 64">
+<circle cx="32" cy="32" fill="none" r="26" stroke="currentColor" stroke-opacity="0.15" stroke-width="6"></circle>
+<circle cx="32" cy="32" fill="none" r="26" stroke="currentColor" stroke-dasharray="163.36" stroke-dashoffset="12" stroke-linecap="round" stroke-width="6" transform="rotate(-90 32 32)"></circle>
+<text fill="currentColor" font-size="13" font-weight="700" text-anchor="middle" x="32" y="36">99%</text>
+</svg>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Origin TLS</span>
+<span class="font-label-md text-label-md text-secondary">Verified</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface-variant">LLM Key Isolation</span>
+<span class="font-label-md text-label-md text-primary">Client-Side Only</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Prominent Cross-Site Consent Card Modal over Dimmed Backdrop -->
+<div aria-labelledby="consent-modal-title" aria-modal="true" class="fixed inset-0 z-50 flex items-center justify-center bg-on-background/45 backdrop-blur-sm p-space-md" id="consent-modal-backdrop" role="dialog">
+<div class="w-full max-w-lg rounded-xl bg-tertiary-fixed p-space-lg shadow-xl flex flex-col gap-space-md">
+<!-- Modal Header -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">policy</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-on-tertiary-fixed-variant">Cross-Site Authorization</span>
+<h2 class="font-headline-sm text-headline-sm text-on-tertiary-fixed" id="consent-modal-title">Cross-Site Agent Request</h2>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container-lowest/80 text-on-tertiary-fixed font-label-sm text-label-sm">Consent Required</span>
+</div>
+<!-- Partner Origin -->
+<div class="p-space-md rounded-lg bg-surface-container-lowest/90 flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">lock</span>
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Partner Origin</span>
+<span class="font-title-md text-title-md text-on-surface font-mono truncate block">https://offer.swaphub.network</span>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shrink-0">Verified Peer</span>
+</div>
+<!-- 140-Character Request Preview -->
+<div class="p-space-md rounded-lg bg-surface-container-lowest/90 flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Request Preview (Sent to Offer Agent)</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant font-mono">140 chars</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-mono leading-relaxed">Swap 12.50 ETH-L2 liquidity for 41,250 USDC on Offer-Node-04; max slippage 0.15%, settlement window 180s, atomic escrow hash 0x8f4a..c91e.</p>
+</div>
+<!-- Trust Note -->
+<div class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-surface-container-lowest/75">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">verified_user</span>
+<p class="font-body-sm text-body-sm text-on-tertiary-fixed">Your key — LLM calls use your provider and key, never the site's</p>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-space-lg py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low transition-colors shadow-sm" id="consent-decline-btn" type="button">
+          Decline
+        </button>
+<button class="px-space-lg py-space-sm rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors shadow-sm flex items-center gap-space-xs" id="consent-allow-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">check</span>
+<span>Allow</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const backdrop = document.getElementById('consent-modal-backdrop');
+    const allowBtn = document.getElementById('consent-allow-btn');
+    const declineBtn = document.getElementById('consent-decline-btn');
+    const reopenBtn = document.getElementById('reopen-consent-btn');
+    const statusBanner = document.getElementById('workspace-status-banner');
+    const statusIcon = document.getElementById('workspace-status-icon');
+    const statusText = document.getElementById('workspace-status-text');
+
+    function closeModal(approved) {
+      backdrop.classList.add('hidden');
+      statusBanner.classList.remove('hidden');
+      statusBanner.classList.add('flex');
+      if (approved) {
+        statusIcon.textContent = 'check_circle';
+        statusIcon.className = 'material-symbols-outlined text-[20px] text-secondary';
+        statusText.textContent = 'Cross-site agent request authorized for https://offer.swaphub.network.';
+      } else {
+        statusIcon.textContent = 'cancel';
+        statusIcon.className = 'material-symbols-outlined text-[20px] text-error';
+        statusText.textContent = 'Cross-site agent request declined. No payload was transmitted.';
+      }
+    }
+
+    allowBtn.addEventListener('click', function () { closeModal(true); });
+    declineBtn.addEventListener('click', function () { closeModal(false); });
+    reopenBtn.addEventListener('click', function () {
+      backdrop.classList.remove('hidden');
+    });
+  })();
+</script></div></main><footer class="w-full bg-surface-container-low py-space-lg"><div class="max-w-7xl mx-auto px-margin flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-body-sm text-body-sm"><span>SwapHub Peer-to-Peer Agentic Swap Network</span><span>Enterprise-Light Shell</span></div></footer></body></html>

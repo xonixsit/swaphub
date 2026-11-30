@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "swap_request"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

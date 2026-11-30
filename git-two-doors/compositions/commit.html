@@ -1,0 +1,76 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #b-commit-title {
+      position: absolute; left: 140px; top: 120px; width: 1200px;
+      font-family: var(--font-display); font-weight: 800; font-size: 92px; line-height: 1.03; letter-spacing: -0.02em; color: var(--ink);
+    }
+    #b-commit-title .line { display: block; }
+    #b-commit-title .word { display: inline-block; }
+    #b-commit-title .accent { color: var(--accent); }
+    #b-commit-term {
+      left: 120px; top: 470px; width: 1000px; height: 340px;
+      background: var(--panel); border: 6px solid #0f0b07; border-radius: 18px; box-shadow: 0 22px 0 rgba(36,28,20,0.12); overflow: hidden;
+    }
+    #b-commit-term .bar { height: 54px; background: #0f0b07; display: flex; align-items: center; gap: 12px; padding: 0 22px; }
+    #b-commit-term .bar i { width: 18px; height: 18px; border-radius: 50%; display: inline-block; }
+    #b-commit-term .bar .r { background: #ff5f56; } #b-commit-term .bar .y { background: #febc2e; } #b-commit-term .bar .g { background: #28c840; }
+    #b-commit-term .body { padding: 28px 34px; font-family: var(--font-mono); font-size: 36px; }
+    #b-commit-term .ps1 { color: var(--term-green); font-weight: 700; }
+    #b-commit-cmd { color: var(--panel-ink); display: inline-block; white-space: nowrap; clip-path: inset(0 100% 0 0); }
+    #b-commit-caret { display: inline-block; width: 20px; height: 38px; background: var(--term-green); vertical-align: -6px; margin-left: 4px; }
+
+    #b-commit-history { left: 820px; top: 900px; width: 900px; height: 8px; }
+    #b-commit-history .line { position: absolute; inset: 0; background: var(--ink); border-radius: 4px; transform-origin: left center; }
+    #b-commit-node { position: absolute; left: 1180px; top: 866px; width: 76px; height: 76px; }
+    #b-commit-host { left: 1520px; top: 360px; width: 240px; height: 288px; }
+  </style>
+  <div id="root" data-composition-id="commit" data-width="1920" data-height="1080">
+    <h1 id="b-commit-title" class="clip" data-start="3.6" data-duration="4.4" data-track-index="2">
+      <span class="line"><span class="word">History</span> <span class="word accent">updated.</span></span>
+    </h1>
+
+    <div id="b-commit-history" class="clip" data-start="2.6" data-duration="5.4" data-track-index="1"><div class="line"></div></div>
+    <div id="b-commit-node" class="clip" data-start="3.0" data-duration="5.0" data-track-index="4">
+      <svg width="76" height="76" viewBox="0 0 76 76">
+        <circle cx="38" cy="38" r="34" fill="#F05033" stroke="#241C14" stroke-width="7"/>
+        <circle cx="38" cy="38" r="12" fill="#FFFFFF"/>
+      </svg>
+    </div>
+
+    <div id="b-commit-term" class="clip" data-start="0.2" data-duration="7.8" data-track-index="4">
+      <div class="bar"><i class="r"></i><i class="y"></i><i class="g"></i></div>
+      <div class="body"><span class="ps1">$</span> <span id="b-commit-cmd">git commit -m "fix"</span><span id="b-commit-caret"></span></div>
+    </div>
+
+    <div id="b-commit-host" class="clip" data-start="0" data-duration="8" data-track-index="4">
+      <svg width="240" height="288" viewBox="0 0 300 360">
+        <ellipse cx="150" cy="346" rx="96" ry="17" fill="#241C14" opacity="0.18"/>
+        <g id="b-commit-bot">
+          <line x1="150" y1="42" x2="150" y2="14" stroke="#241C14" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="150" cy="10" r="12" fill="#F05033" stroke="#241C14" stroke-width="8"/>
+          <rect x="55" y="46" width="190" height="228" rx="48" fill="#FBF7F0" stroke="#241C14" stroke-width="8"/>
+          <rect x="85" y="82" width="130" height="108" rx="28" fill="#241C14"/>
+          <g id="b-commit-eyes"><circle cx="121" cy="128" r="14" fill="#7EE787"/><circle cx="179" cy="128" r="14" fill="#7EE787"/></g>
+          <path d="M116 156 Q150 188 184 156" stroke="#7EE787" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <g style="transform-box: fill-box; transform-origin: 50% 0%;"><rect x="18" y="150" width="48" height="20" rx="10" fill="#FBF7F0" stroke="#241C14" stroke-width="8"/></g>
+          <g id="b-commit-arm-r" style="transform-box: fill-box; transform-origin: 50% 0%;"><rect x="234" y="150" width="48" height="20" rx="10" fill="#FBF7F0" stroke="#241C14" stroke-width="8"/></g>
+          <rect x="96" y="268" width="40" height="26" rx="12" fill="#FBF7F0" stroke="#241C14" stroke-width="8"/>
+          <rect x="164" y="268" width="40" height="26" rx="12" fill="#FBF7F0" stroke="#241C14" stroke-width="8"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-commit-term", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.2);
+    tl.fromTo("#b-commit-cmd", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.52, ease: "none" }, 0.8);
+    tl.to("#b-commit-caret", { opacity: 0.15, duration: 0.18, yoyo: true, repeat: 7, ease: "none" }, 0.8);
+    tl.fromTo("#b-commit-history .line", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 2.6);
+    tl.fromTo("#b-commit-node", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.36, ease: "back.out(1.7)" }, 3.0);
+    tl.fromTo("#b-commit-title .word", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power2.out", stagger: 0.08 }, 3.6);
+    tl.to("#b-commit-arm-r", { rotation: -150, duration: 0.34, ease: "back.out(1.5)" }, 4.8);
+    tl.to("#b-commit-bot", { y: -8, duration: 2.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.2);
+    window.__timelines["commit"] = tl;
+  </script>
+</template>

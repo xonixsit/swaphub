@@ -1,0 +1,68 @@
+{
+  "brand": "SwapHub Request Assistant",
+  "networks": [
+    {
+      "name": "swap_request",
+      "front_man": "requester_agent",
+      "hocon": "./swap_request.network.json",
+      "description": "Post a need and find a swap match across the SwapHub network.",
+      "tags": ["agentified-website"],
+      "sample_queries": [
+        "I need a ladder this Saturday",
+        "Post a need for a power drill",
+        "List my current needs",
+        "Confirm a swap with a matched provider"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": ["http://localhost:8082"],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Only the SwapHub offer site is a peer."
+  },
+  "agent_mcp": {
+    "protocol": "swap-request-agent-mcp/v1",
+    "network": "swap_request",
+    "front_man": "requester_agent",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#2563eb"
+  },
+  "linking": {
+    "protocol": "swap-request-link/v1",
+    "exports": [
+      {
+        "network": "swap_request",
+        "front_man": "requester_agent",
+        "aliases": ["swap_request", "requester_agent"],
+        "url": "swap_request"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": ["post_need", "list_my_needs", "confirm_swap"]
+  }
+}

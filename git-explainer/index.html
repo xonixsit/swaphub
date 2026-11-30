@@ -1,0 +1,80 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"color-ground","type":"color","label":"Paper","default":"#E9EFF6"},
+    {"id":"color-ink","type":"color","label":"Ink","default":"#16233A"},
+    {"id":"color-accent","type":"color","label":"Accent (git orange)","default":"#F05033"},
+    {"id":"channel","type":"string","label":"Channel handle","default":"@yourchannel"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: var(--color-ground, #e9eff6);
+        --grid: #cbd8e6;
+        --ink: var(--color-ink, #16233a);
+        --accent: var(--color-accent, #f05033);
+        --teal: #17a398;
+        --panel: #1b2430;
+        --panel-ink: #e6edf3;
+        --term-green: #7ee787;
+        --font-display: "Outfit", sans-serif;
+        --font-body: "Inter", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        font-family: var(--font-body);
+        color: var(--ink);
+      }
+      .clip { position: absolute; }
+      #world {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        background-color: var(--ground);
+        background-image:
+          repeating-linear-gradient(0deg, var(--grid) 0 2px, transparent 2px 40px),
+          repeating-linear-gradient(90deg, var(--grid) 0 2px, transparent 2px 40px);
+        background-position: center center;
+      }
+      .scene-host { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="42"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div id="world" class="clip" data-start="0" data-duration="42" data-track-index="0"></div>
+
+      <div id="scene-hook" class="scene-host" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="scene-working" class="scene-host" data-composition-id="working" data-composition-src="compositions/working.html" data-start="6" data-duration="6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="scene-add" class="scene-host" data-composition-id="add" data-composition-src="compositions/add.html" data-start="12" data-duration="10" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="scene-commit" class="scene-host" data-composition-id="commit" data-composition-src="compositions/commit.html" data-start="22" data-duration="12" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="scene-outro" class="scene-host" data-composition-id="outro" data-composition-src="compositions/outro.html" data-start="34" data-duration="8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

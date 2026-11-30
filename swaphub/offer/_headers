@@ -1,0 +1,5 @@
+/agent-manifest.json
+  Access-Control-Allow-Origin: *
+
+/swap_offer.network.json
+  Access-Control-Allow-Origin: *

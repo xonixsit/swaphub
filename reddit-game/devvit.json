@@ -1,0 +1,20 @@
+{
+  "name": "tap-target",
+  "version": "0.0.1",
+  "description": "Tap the target",
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "entry": "index.html"
+      }
+    }
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.js"
+  },
+  "permissions": {
+    "reddit": true
+  }
+}

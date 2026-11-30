@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    .brow { position: absolute; left: 200px; width: 1520px; height: 90px; }
+    .brow .blabel { position: absolute; left: 0; top: 26px; width: 220px; font-family: var(--font-mono); font-size: 34px; font-weight: 700; }
+    .brow .bline { position: absolute; left: 240px; top: 44px; width: 1000px; height: 8px; background: var(--ink); border-radius: 4px; transform-origin: left center; }
+    .brow .bnode { position: absolute; left: 700px; top: 8px; width: 76px; height: 76px; }
+    .brow .btext { position: absolute; left: 800px; top: 30px; font-family: var(--font-mono); font-size: 30px; font-weight: 700; }
+    #b-row-disk { top: 250px; }
+    #b-row-disk .blabel { color: var(--disk); }
+    #b-row-disk .btext { color: #8a7f6d; }
+    #b-row-git { top: 400px; }
+    #b-row-git .blabel { color: var(--accent); }
+    #b-row-git .btext { color: var(--accent); }
+
+    #b-pay-take {
+      position: absolute; left: 0; right: 0; top: 600px; text-align: center;
+      font-family: var(--font-display); font-weight: 800; font-size: 132px; letter-spacing: -0.02em; color: var(--ink);
+    }
+    #b-pay-take .word { display: inline-block; }
+    #b-pay-take .accent { color: var(--accent); }
+    #b-pay-sub {
+      position: absolute; left: 0; right: 0; top: 980px; text-align: center;
+      font-family: var(--font-mono); font-size: 34px; font-weight: 700; color: #8a7f6d;
+    }
+    #b-pay-sub .accent { color: var(--accent); }
+  </style>
+  <div id="root" data-composition-id="payoff" data-width="1920" data-height="1080">
+    <div id="b-row-disk" class="brow clip" data-start="0.1" data-duration="5.9" data-track-index="1">
+      <span class="blabel">Ctrl+S</span>
+      <div class="bline"></div>
+      <div class="bnode"><svg width="76" height="76" viewBox="0 0 76 76"><circle cx="38" cy="38" r="30" fill="none" stroke="#8a7f6d" stroke-width="6" stroke-dasharray="10 10"/></svg></div>
+      <span class="btext">no commit</span>
+    </div>
+    <div id="b-row-git" class="brow clip" data-start="0.5" data-duration="5.5" data-track-index="1">
+      <span class="blabel">git commit</span>
+      <div class="bline"></div>
+      <div class="bnode"><svg width="76" height="76" viewBox="0 0 76 76"><circle cx="38" cy="38" r="34" fill="#F05033" stroke="#241C14" stroke-width="7"/><circle cx="38" cy="38" r="12" fill="#FFFFFF"/></svg></div>
+      <span class="btext">committed</span>
+    </div>
+
+    <h1 id="b-pay-take" class="clip" data-start="1.4" data-duration="4.6" data-track-index="2">
+      <span class="word">Save</span> <span class="word">≠</span> <span class="word accent">commit.</span>
+    </h1>
+    <div id="b-pay-sub" class="clip" data-start="3.0" data-duration="3.0" data-track-index="2">
+      <span data-var-text="channel">@yourchannel</span> <span class="accent">·</span> new tutorials weekly
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-row-disk .bline", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.1);
+    tl.fromTo("#b-row-git .bline", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.5);
+    tl.fromTo("#b-row-git .bnode", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.34, ease: "back.out(1.7)" }, 0.9);
+    tl.fromTo("#b-pay-take .word", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power2.out", stagger: 0.1 }, 1.4);
+    tl.fromTo("#b-pay-sub", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power4.out" }, 3.0);
+    window.__timelines["payoff"] = tl;
+  </script>
+</template>

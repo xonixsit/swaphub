@@ -1,0 +1,622 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#c-commit-plate\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#c-commit-plate",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-recipe\\compositions\\commit.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.2s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 9 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-recipe\\compositions\\commit.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-recipe\\compositions\\hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-recipe\\compositions\\plate.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\xonixs_kilo\\git-recipe\\compositions\\prep.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 5
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 4,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 9.444,
+        "selector": "#c-prep-host > svg:nth-of-type(1) > ellipse:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1599.6,
+          "top": 601.27,
+          "right": 1740.4,
+          "bottom": 626.2,
+          "width": 140.8,
+          "height": 24.93
+        },
+        "containerSelector": "#c-prep-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1560,
+          "top": 360,
+          "right": 1780,
+          "bottom": 624,
+          "width": 220,
+          "height": 264
+        },
+        "overflow": {
+          "bottom": 2.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/prep.html",
+        "bbox": {
+          "x": 1599.6,
+          "y": 601.27,
+          "width": 140.8,
+          "height": 24.93
+        },
+        "firstSeen": 9.444,
+        "lastSeen": 17,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          9.444,
+          13.222,
+          17
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 20.778,
+        "selector": "#c-commit-host > svg:nth-of-type(1) > ellipse:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1599.6,
+          "top": 601.27,
+          "right": 1740.4,
+          "bottom": 626.2,
+          "width": 140.8,
+          "height": 24.93
+        },
+        "containerSelector": "#c-commit-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1560,
+          "top": 360,
+          "right": 1780,
+          "bottom": 624,
+          "width": 220,
+          "height": 264
+        },
+        "overflow": {
+          "bottom": 2.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/commit.html",
+        "bbox": {
+          "x": 1599.6,
+          "y": 601.27,
+          "width": 140.8,
+          "height": 24.93
+        },
+        "firstSeen": 20.778,
+        "lastSeen": 24.556,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20.778,
+          24.556
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 28.333,
+        "selector": "#c-plate-host > svg:nth-of-type(1) > ellipse:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1459.6,
+          "top": 441.27,
+          "right": 1600.4,
+          "bottom": 466.2,
+          "width": 140.8,
+          "height": 24.93
+        },
+        "containerSelector": "#c-plate-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1420,
+          "top": 200,
+          "right": 1640,
+          "bottom": 464,
+          "width": 220,
+          "height": 264
+        },
+        "overflow": {
+          "bottom": 2.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/plate.html",
+        "bbox": {
+          "x": 1459.6,
+          "y": 441.27,
+          "width": 140.8,
+          "height": 24.93
+        },
+        "firstSeen": 28.333,
+        "lastSeen": 32.111,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          28.333,
+          32.111
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 5.667,
+        "selector": "#c-hook-host > svg:nth-of-type(1) > ellipse:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1273.2,
+          "top": 953.2,
+          "right": 1426.8,
+          "bottom": 980.4,
+          "width": 153.6,
+          "height": 27.2
+        },
+        "containerSelector": "#c-hook-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1230,
+          "top": 690,
+          "right": 1470,
+          "bottom": 978,
+          "width": 240,
+          "height": 288
+        },
+        "overflow": {
+          "bottom": 2.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 1273.2,
+          "y": 953.2,
+          "width": 153.6,
+          "height": 27.2
+        },
+        "firstSeen": 5.667,
+        "lastSeen": 5.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.667
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 9.444,
+        "selector": "#c-prep-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1573.2,
+          "top": 355.47,
+          "right": 1766.8,
+          "bottom": 572.54,
+          "width": 193.6,
+          "height": 217.07
+        },
+        "containerSelector": "#c-prep-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1560,
+          "top": 360,
+          "right": 1780,
+          "bottom": 624,
+          "width": 220,
+          "height": 264
+        },
+        "overflow": {
+          "top": 4.53
+        },
+        "dataAttributes": {
+          "data-svg-origin": "18 -2"
+        },
+        "sourceFile": "compositions/prep.html",
+        "bbox": {
+          "x": 1573.2,
+          "y": 355.47,
+          "width": 193.6,
+          "height": 217.07
+        },
+        "firstSeen": 9.444,
+        "lastSeen": 9.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.444
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 20.778,
+        "selector": "#c-commit-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1573.2,
+          "top": 352.74,
+          "right": 1766.8,
+          "bottom": 569.8,
+          "width": 193.6,
+          "height": 217.07
+        },
+        "containerSelector": "#c-commit-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1560,
+          "top": 360,
+          "right": 1780,
+          "bottom": 624,
+          "width": 220,
+          "height": 264
+        },
+        "overflow": {
+          "top": 7.26
+        },
+        "dataAttributes": {
+          "data-svg-origin": "18 -2"
+        },
+        "sourceFile": "compositions/commit.html",
+        "bbox": {
+          "x": 1573.2,
+          "y": 352.74,
+          "width": 193.6,
+          "height": 217.07
+        },
+        "firstSeen": 20.778,
+        "lastSeen": 24.556,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20.778,
+          24.556
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 32.111,
+        "selector": "#c-plate-bot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1433.2,
+          "top": 198.53,
+          "right": 1896.99,
+          "bottom": 609.86,
+          "width": 463.79,
+          "height": 411.33
+        },
+        "containerSelector": "#c-plate-host > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1420,
+          "top": 200,
+          "right": 1640,
+          "bottom": 464,
+          "width": 220,
+          "height": 264
+        },
+        "overflow": {
+          "right": 256.99,
+          "bottom": 145.86
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/plate.html",
+        "bbox": {
+          "x": 1433.2,
+          "y": 198.53,
+          "width": 463.79,
+          "height": 411.33
+        },
+        "firstSeen": 32.111,
+        "lastSeen": 32.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.111
+        ]
+      }
+    ],
+    "duration": 34,
+    "samples": [
+      1.889,
+      5.667,
+      9.444,
+      13.222,
+      17,
+      20.778,
+      24.556,
+      28.333,
+      32.111
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 7,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.95:1; WCAG AA requires 3:1.",
+        "text": "·",
+        "fg": "rgb(240,80,51)",
+        "bg": "rgb(233,185,73)",
+        "ratio": 1.95,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(187,62,40)",
+        "large": true,
+        "selector": "div > div:nth-of-type(5) > div > div:nth-of-type(4) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/plate.html",
+        "bbox": {
+          "x": 868.203125,
+          "y": 980,
+          "width": 20.40625,
+          "height": 45
+        },
+        "time": 32.111,
+        "times": [
+          32.111
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.889,
+      9.444,
+      17,
+      24.556,
+      32.111
+    ],
+    "checked": 24,
+    "passed": 23
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 34 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.13 s (2.88–7.00 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 2.875,
+        "seconds": 4.125,
+        "floorSeconds": 3,
+        "until": 7
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.25 s (12.63–17.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 12.625,
+        "seconds": 5.25,
+        "floorSeconds": 3,
+        "until": 17.875
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.13 s (23.75–27.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 23.75,
+        "seconds": 4.125,
+        "floorSeconds": 3,
+        "until": 27.875
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 272
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

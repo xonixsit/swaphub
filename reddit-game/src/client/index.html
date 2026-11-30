@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Tap Target</title>
+<style>body{margin:0;background:#1a1a2e;color:#eee;font-family:sans-serif;display:flex;flex-direction:column;align-items:center}canvas{border:2px solid #fff;margin-top:10px}#score{font-size:24px;margin-top:10px}</style>
+</head><body>
+<h1>Tap the Target</h1>
+<div id="score">Score: 0</div>
+<canvas id="c" width="400" height="400"></canvas>
+<script>
+const c=document.getElementById('c'),ctx=c.getContext('2d');let score=0,tx=200,ty=200;
+function move(){tx=Math.random()*360+20;ty=Math.random()*360+20;}
+c.addEventListener('click',e=>{const r=c.getBoundingClientRect();const x=e.clientX-r.left,y=e.clientY-r.top;if(Math.hypot(x-tx,y-ty)<25){score++;document.getElementById('score').textContent='Score: '+score;move();}});
+function draw(){ctx.fillStyle='#1a1a2e';ctx.fillRect(0,0,400,400);ctx.fillStyle='#ff4757';ctx.beginPath();ctx.arc(tx,ty,20,0,Math.PI*2);ctx.fill();requestAnimationFrame(draw);}
+move();draw();
+</script></body></html>

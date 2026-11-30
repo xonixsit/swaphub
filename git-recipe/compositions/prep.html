@@ -1,0 +1,83 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #c-prep-title {
+      position: absolute; left: 140px; top: 110px; width: 1200px;
+      font-family: var(--font-display); font-size: 96px; letter-spacing: -0.02em; color: var(--ink);
+    }
+    #c-prep-title .accent { color: var(--accent-text); }
+    #c-prep-card {
+      left: 150px; top: 380px; width: 360px; height: 420px;
+      background: var(--card); border: 8px solid var(--ink); border-radius: 16px; box-shadow: 10px 10px 0 rgba(26,20,16,0.22);
+    }
+    #c-prep-card .ctitle { position: absolute; left: 28px; top: 24px; font-family: var(--font-display); font-size: 40px; color: var(--ink); }
+    #c-prep-card .cline { position: absolute; left: 28px; height: 12px; border-radius: 6px; background: #e4dcc6; }
+    #c-prep-card .c1 { top: 110px; width: 220px; }
+    #c-prep-card .c2 { top: 160px; width: 170px; }
+    #c-prep-file { left: 560px; top: 360px; width: 170px; height: 217px; }
+    #c-prep-bowl { left: 1000px; top: 470px; width: 520px; height: 320px; }
+    #c-prep-step {
+      position: absolute; left: 150px; top: 860px;
+      font-family: var(--font-display); font-size: 110px; letter-spacing: -0.02em; color: var(--ink);
+    }
+    #c-prep-step .accent { color: var(--accent-text); }
+    #c-prep-host { left: 1560px; top: 360px; width: 220px; height: 264px; }
+  </style>
+  <div id="root" data-composition-id="prep" data-width="1920" data-height="1080">
+    <h1 id="c-prep-title" class="clip" data-start="0.2" data-duration="9.8" data-track-index="2">Ingredients: one <span class="accent">change</span></h1>
+
+    <div id="c-prep-card" class="clip" data-start="0.1" data-duration="9.9" data-track-index="1">
+      <span class="ctitle">Ingredients</span>
+      <div class="cline c1"></div><div class="cline c2"></div>
+    </div>
+
+    <div id="c-prep-bowl" class="clip" data-start="0.2" data-duration="9.8" data-track-index="1">
+      <svg width="520" height="320" viewBox="0 0 520 320">
+        <path d="M40 60 L480 60 L420 260 Q260 300 100 260 Z" fill="#FBF6E9" stroke="#1A1410" stroke-width="8" stroke-linejoin="round"/>
+        <rect x="20" y="40" width="480" height="34" rx="17" fill="#F05033" stroke="#1A1410" stroke-width="8"/>
+      </svg>
+    </div>
+
+    <div id="c-prep-file" class="clip" data-start="0.3" data-duration="9.7" data-track-index="3">
+      <svg width="170" height="217" viewBox="0 0 180 230">
+        <rect x="7" y="7" width="166" height="216" rx="13" fill="#FFFFFF" stroke="#1A1410" stroke-width="7"/>
+        <path d="M122 7 L173 58 L122 58 Z" fill="#EFE9DF" stroke="#1A1410" stroke-width="7" stroke-linejoin="round"/>
+        <rect x="30" y="86" width="100" height="13" rx="6" fill="#D8CFC0"/>
+        <rect x="30" y="118" width="74" height="13" rx="6" fill="#D8CFC0"/>
+        <rect x="30" y="150" width="116" height="15" rx="7" fill="#F05033"/>
+      </svg>
+    </div>
+
+    <div id="c-prep-step" class="clip" data-start="2.0" data-duration="8.0" data-track-index="2">step 1 · <span class="accent">git add</span></div>
+
+    <div id="c-prep-host" class="clip" data-start="0" data-duration="10" data-track-index="4">
+      <svg width="220" height="264" viewBox="0 0 300 360">
+        <ellipse cx="150" cy="346" rx="96" ry="17" fill="#1A1410" opacity="0.22"/>
+        <g id="c-prep-bot">
+          <line x1="150" y1="42" x2="150" y2="14" stroke="#1A1410" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="150" cy="10" r="12" fill="#F05033" stroke="#1A1410" stroke-width="8"/>
+          <rect x="55" y="46" width="190" height="228" rx="48" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/>
+          <rect x="85" y="82" width="130" height="108" rx="28" fill="#1A1410"/>
+          <g id="c-prep-eyes"><circle cx="121" cy="128" r="14" fill="#7EE787"/><circle cx="179" cy="128" r="14" fill="#7EE787"/></g>
+          <path d="M120 158 Q150 182 180 158" stroke="#7EE787" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <g id="c-prep-arm-l" style="transform-box: fill-box; transform-origin: 50% 0%;"><rect x="18" y="150" width="48" height="20" rx="10" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/></g>
+          <g style="transform-box: fill-box; transform-origin: 50% 0%;"><rect x="234" y="150" width="48" height="20" rx="10" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/></g>
+          <rect x="96" y="268" width="40" height="26" rx="12" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/>
+          <rect x="164" y="268" width="40" height="26" rx="12" fill="#FBF6E9" stroke="#1A1410" stroke-width="8"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-prep-title", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 0.2);
+    tl.fromTo("#c-prep-card", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#c-prep-bowl", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.2);
+    tl.fromTo("#c-prep-file", { opacity: 0, y: -30, filter: "blur(5px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "power3.out" }, 0.3);
+    tl.fromTo("#c-prep-step", { opacity: 0, scale: 1.4, filter: "blur(8px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.5)" }, 2.0);
+    tl.to("#c-prep-file", { x: 560, y: 150, scale: 0.7, duration: 0.6, ease: "power3.inOut" }, 3.2);
+    tl.to("#c-prep-arm-l", { rotation: 60, duration: 0.3, ease: "back.out(1.4)" }, 3.4);
+    tl.to("#c-prep-bot", { y: -8, duration: 2.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.2);
+    window.__timelines["prep"] = tl;
+  </script>
+</template>
